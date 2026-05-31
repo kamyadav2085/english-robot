@@ -1,0 +1,1291 @@
+<!DOCTYPE html>
+<html lang="en"><head><style id="qw-theme">:root {
+  --color-bg: #faf9fc;
+  --color-text: #1a1a1a;
+  --color-navbar-bg: #f9f9fb;
+  --color-bg-chat-view: #fcfcfd;
+  --color-bg-secondary: #ffffff;
+  --color-bg-tertiary: #f9fafb;
+  --color-bg-hover: #f3f4f6;
+  --color-surface: #f9fafb;
+  --color-surface-hover: #f3f4f6;
+  --color-surface-active: #e5e7eb;
+  --color-border: rgba(0, 0, 0, .12);
+  --color-border-light: rgba(0, 0, 0, .06);
+  --color-border-strong: #d1d5db;
+  --color-primary: #4200db;
+  --color-primary-dark: #35009e;
+  --color-primary-light: #8575ff;
+  --color-primary-bg: #e8e6ff;
+  --color-primary-hover-border: #35009e;
+  --color-nav-icon-active: #4200db;
+  --color-nav-hover-border: #4200db;
+  --color-primary-alpha-3: color-mix(in srgb, #4200db 3%, transparent);
+  --color-primary-alpha-5: color-mix(in srgb, #4200db 5%, transparent);
+  --color-primary-alpha-8: color-mix(in srgb, #4200db 8%, transparent);
+  --color-primary-alpha-12: color-mix(in srgb, #4200db 12%, transparent);
+  --color-primary-alpha-15: color-mix(in srgb, #4200db 15%, transparent);
+  --color-primary-alpha-20: color-mix(in srgb, #4200db 20%, transparent);
+  --color-primary-alpha-25: color-mix(in srgb, #4200db 25%, transparent);
+  --color-primary-alpha-30: color-mix(in srgb, #4200db 30%, transparent);
+  --color-primary-alpha-40: color-mix(in srgb, #4200db 40%, transparent);
+  --color-primary-alpha-50: color-mix(in srgb, #4200db 50%, transparent);
+  --color-primary-alpha-60: color-mix(in srgb, #4200db 60%, transparent);
+  --color-primary-subtle: color-mix(in srgb, #4200db 12%, transparent);
+  --color-primary-border: color-mix(in srgb, #4200db 30%, transparent);
+  --color-focus-ring: color-mix(in srgb, #4200db 50%, transparent);
+  --color-sidebar-hover: color-mix(in srgb, #4200db 12%, transparent);
+  --color-accent: #4200db;
+  --color-accent-foreground: #4200db;
+  --color-accent-dark: #35009e;
+  --color-accent-light: #e8e6ff;
+  --color-accent-inverse: #ffffff;
+  --color-link: #4200db;
+  --color-primary-gradient-end: #e8e6ff;
+  --color-primary-bg-solid: #e8e6ff;
+  --color-user-bubble: #F3F3F7;
+  --color-text-secondary: #5e5e5e;
+  --color-text-tertiary: #656871;
+  --color-text-muted: #9ca3af;
+  --color-text-on-primary: #ffffff;
+  --color-success: #00802f;
+  --color-success-dark: #00471e;
+  --color-success-light: #d9ffd6;
+  --color-success-hover: #005c26;
+  --color-success-bg: rgba(0, 128, 47, .1);
+  --color-success-border: rgba(0, 128, 47, .3);
+  --color-success-foreground: #00802f;
+  --color-success-dark-foreground: #00471e;
+  --color-error: #db0000;
+  --color-error-dark: #700000;
+  --color-error-light: #ffe0e0;
+  --color-error-hover: #ffe0e0;
+  --color-error-bg: rgba(219, 0, 0, .08);
+  --color-error-border: #ffe0e0;
+  --color-error-active-border: #db0000;
+  --color-error-foreground: #db0000;
+  --color-error-dark-foreground: #700000;
+  --color-error-inverse: #ffffff;
+  --color-warning: #f2b100;
+  --color-warning-dark: #573a00;
+  --color-warning-light: #fffbbd;
+  --color-warning-hover: #db9200;
+  --color-warning-bg: rgba(242, 177, 0, .1);
+  --color-warning-border: rgba(242, 177, 0, .3);
+  --color-warning-foreground: #f2b100;
+  --color-warning-dark-foreground: #573a00;
+  --color-warning-inverse: #573a00;
+  --color-surface-warning: #fffbbd;
+  --color-text-warning: #573a00;
+  --color-info: #006ce0;
+  --color-info-dark: #002a66;
+  --color-info-light: #d1f1ff;
+  --color-info-hover: #003b8f;
+  --color-info-bg: rgba(0, 108, 224, .08);
+  --color-info-border: rgba(0, 108, 224, .3);
+  --color-info-foreground: #006ce0;
+  --color-info-dark-foreground: #002a66;
+  --color-info-inverse: #ffffff;
+  --color-overlay: rgba(0, 0, 0, .5);
+  --color-shadow: rgba(0, 0, 0, .08);
+  --color-hover: rgba(0, 0, 0, .05);
+  --color-tooltip-bg: rgba(0, 0, 0, .85);
+  --color-tooltip-text: #ffffff;
+  --color-voice-purple: #8575ff;
+  --color-voice-purple-dark: #4200db;
+  --color-voice-purple-light: #8575ff;
+  --color-voice-red: #db0000;
+  --color-voice-red-dark: #700000;
+  --color-voice-amber: #f2b100;
+  --color-voice-purple-glow: rgba(66, 0, 219, .4);
+  --color-voice-red-glow: rgba(219, 0, 0, .4);
+  --font-sans: "Amazon Ember", "Helvetica Neue", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: "SF Mono", "Monaco", "Menlo", "Consolas", monospace;
+  --text-2xs: .5625rem;
+  --text-xs: .625rem;
+  --text-sm: .6875rem;
+  --text-base: .75rem;
+  --text-md: .8125rem;
+  --text-lg: .875rem;
+  --text-xl: 1rem;
+  --text-2xl: 1.125rem;
+  --text-3xl: 1.25rem;
+  --text-4xl: 1.5rem;
+  --text-5xl: 2rem;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-card: 12px;
+  --radius-lg: 16px;
+  --radius-pill: 8px;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, .05);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, .08);
+  --color-success-bg-solid: #d9ffd6;
+  --color-error-bg-solid: #ffe0e0;
+  --color-error-border-solid: #ffe0e0;
+  --color-warning-bg-solid: #fffbbd;
+  --color-warning-text: #573a00;
+  --color-info-bg-solid: #d1f1ff;
+  --color-info-bg-solid-alt: #d1f1ff;
+  --color-info-text: #002a66;
+  --color-info-text-alt: #002a66;
+  --color-emerald: #10b981;
+  --color-teal: #4ecdc4;
+  --color-code-bg: #F3F3F7;
+  --color-code-header-bg: #f1f3f5;
+  --color-code-text: #24292e;
+  --color-code-border: #e1e4e8;
+  --color-code-muted: #6a737d;
+  --color-inline-code-bg: #F3F3F7;
+  --color-inline-code-text: #24292e;
+  --color-inline-code-border: #e1e4e8;
+  --color-scrollbar-thumb: #d1d5db;
+  --color-scrollbar-track: transparent;
+  --color-graph-node-text: #333333;
+  --color-graph-node-text-dim: #7F8C8D;
+  --color-graph-edge-default: #95A5A6;
+  --color-graph-edge-cross: #E67E22;
+  --color-graph-edge-text: #666666;
+  --color-graph-edge-stroke: #ffffff;
+  --color-graph-highlight-bg: #FF6B6B;
+  --color-graph-highlight-border: #E74C3C;
+  --color-graph-search-bg: #FFD700;
+  --color-graph-search-border: #FFA500;
+  --color-graph-focus-border: #C0392B;
+  --color-graph-external-border: #95A5A6;
+  --color-graph-cat-file: #3498DB;
+  --color-graph-cat-folder: #7F8C8D;
+  --color-graph-cat-file-aggregate: #2980B9;
+  --color-graph-cat-class: #9B59B6;
+  --color-graph-cat-function: #2ECC71;
+  --color-graph-cat-method: #1ABC9C;
+  --color-graph-cat-variable: #F39C12;
+  --color-graph-cat-import: #D35400;
+  --color-graph-cat-module: #5B6ABF;
+  --color-graph-cat-concept: #E74C3C;
+  --color-graph-cat-person: #FF6B6B;
+  --color-graph-cat-org: #4ECDC4;
+  --color-graph-cat-organization: #4ECDC4;
+  --color-graph-cat-product: #A29BFE;
+  --color-graph-cat-metric: #FD79A8;
+  --color-graph-cat-location: #34495E;
+  --color-graph-cat-date: #E056A0;
+  --color-graph-cat-code: #3498DB;
+  --color-graph-cat-doc: #7F8C8D;
+  --color-graph-cat-url: #00B894;
+  --color-graph-cat-email: #6C5CE7;
+  --color-graph-cat-unknown: #BDC3C7;
+  --color-graph-rel-contains: #BDC3C7;
+  --color-graph-rel-extends: #9B59B6;
+  --color-graph-rel-implements: #3498DB;
+  --color-graph-rel-imports: #E67E22;
+  --color-graph-rel-uses: #2ECC71;
+  --color-graph-rel-calls: #27AE60;
+  --color-graph-rel-references: #F39C12;
+  --color-graph-rel-related-to: #95A5A6;
+  --color-graph-rel-works-on: #E74C3C;
+  --color-graph-rel-owns: #1ABC9C;
+  --color-graph-rel-depends-on: #E67E22;
+  --color-graph-rel-parent-of: #BDC3C7;
+  --qs-content: #ffffff;
+  --qs-main: #f9fafb;
+  --qs-primary-foreground: #1a1a1a;
+  --qs-secondary-foreground: #5e5e5e;
+  --qs-tertiary-foreground: #9ca3af;
+  --qs-placeholder-foreground: #9ca3af;
+  --qs-divider: rgba(0, 0, 0, .12);
+  --qs-default-border: rgba(0, 0, 0, .12);
+  --qs-neutral-soft: #d1d5db;
+  --qs-neutral-gray-50: #f9fafb;
+  --qs-tertiary-background: #f9fafb;
+  --qs-action-hover: rgba(0, 0, 0, .05);
+  --qs-primary-default: #4200db;
+  --qs-primary-dark: #35009e;
+  --qs-primary-light: #e8e6ff;
+  --qs-success-default: #00802f;
+  --qs-error-default: #db0000;
+  --qs-font-sans: "Amazon Ember", "Helvetica Neue", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --react-pdf-text-layer: 1;
+  --highlight-bg-color: rgba(180, 0, 170, 1);
+  --highlight-selected-bg-color: rgba(0, 100, 0, 1);
+  --react-pdf-annotation-layer: 1;
+  --annotation-unfocused-field-background: url("data:image/svg+xml;charset=UTF-8,<svg width='1px' height='1px' xmlns='http://www.w3.org/2000/svg'><rect width='100%' height='100%' style='fill:rgba(0, 54, 255, 0.13);'/></svg>");
+  --input-focus-border-color: Highlight;
+  --input-focus-outline: 1px solid Canvas;
+  --input-unfocused-border-color: transparent;
+  --input-disabled-border-color: transparent;
+  --input-hover-border-color: black;
+  --link-outline: none;
+}
+body { background: var(--color-bg); }</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Correction Robot - Lip Sync Avatar</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(160deg, #0f0c29, #302b63, #24243e);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 24px 20px;
+            color: #e8e8e8;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 16px;
+        }
+
+        .header h1 { font-size: 22px; font-weight: 700; color: #ffffff; margin-bottom: 4px; }
+        .header p { color: #a0a0b8; font-size: 13px; }
+
+        /* ==================== AVATAR ==================== */
+        .avatar-container {
+            position: relative;
+            width: 200px;
+            height: 240px;
+            margin: 0 auto 20px;
+        }
+
+        /* Face shape */
+        .face {
+            width: 160px;
+            height: 190px;
+            background: linear-gradient(180deg, #f5d0a9, #e8b88a);
+            border-radius: 80px 80px 60px 60px;
+            position: absolute;
+            top: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3), inset 0 -4px 10px rgba(0,0,0,0.05);
+            overflow: hidden;
+        }
+
+        /* Hair */
+        .hair {
+            width: 170px;
+            height: 100px;
+            background: linear-gradient(180deg, #2c1810, #1a0f0a);
+            border-radius: 85px 85px 20px 20px;
+            position: absolute;
+            top: 10px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 2;
+        }
+
+        .hair::after {
+            content: '';
+            width: 160px;
+            height: 40px;
+            background: linear-gradient(180deg, #2c1810, transparent);
+            position: absolute;
+            bottom: -20px;
+            left: 5px;
+            border-radius: 0 0 40px 40px;
+        }
+
+        /* Ears */
+        .ear {
+            width: 22px;
+            height: 36px;
+            background: #e8b88a;
+            border-radius: 50%;
+            position: absolute;
+            top: 100px;
+            box-shadow: inset -2px 0 4px rgba(0,0,0,0.1);
+        }
+        .ear.left { left: 8px; }
+        .ear.right { right: 8px; }
+
+        /* Eyes */
+        .eyes {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            position: absolute;
+            top: 75px;
+            width: 100%;
+        }
+
+        .eye {
+            width: 28px;
+            height: 28px;
+            background: white;
+            border-radius: 50%;
+            position: relative;
+            box-shadow: inset 0 2px 4px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        .eyeball {
+            width: 14px;
+            height: 14px;
+            background: #2c1810;
+            border-radius: 50%;
+            position: absolute;
+            top: 8px;
+            left: 7px;
+            transition: all 0.2s;
+        }
+
+        .eyeball::after {
+            content: '';
+            width: 5px;
+            height: 5px;
+            background: white;
+            border-radius: 50%;
+            position: absolute;
+            top: 2px;
+            right: 2px;
+        }
+
+        .eyelid {
+            width: 100%;
+            height: 0%;
+            background: #f5d0a9;
+            position: absolute;
+            top: 0;
+            left: 0;
+            transition: height 0.1s;
+            z-index: 2;
+        }
+
+        .eye.blink .eyelid { height: 100%; }
+
+        /* Eyebrows */
+        .eyebrows {
+            display: flex;
+            justify-content: center;
+            gap: 46px;
+            position: absolute;
+            top: 62px;
+            width: 100%;
+        }
+
+        .eyebrow {
+            width: 30px;
+            height: 6px;
+            background: #2c1810;
+            border-radius: 3px;
+            transition: all 0.3s;
+        }
+
+        .face.surprised .eyebrow { transform: translateY(-5px); }
+        .face.happy .eyebrow { transform: rotate(-3deg) translateY(-2px); }
+
+        /* Nose */
+        .nose {
+            width: 14px;
+            height: 18px;
+            background: linear-gradient(180deg, transparent, rgba(0,0,0,0.06));
+            border-radius: 50% 50% 50% 50%;
+            position: absolute;
+            top: 108px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .nose::after {
+            content: '';
+            width: 18px;
+            height: 8px;
+            border-bottom: 2px solid rgba(0,0,0,0.08);
+            border-radius: 50%;
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        /* Mouth - THE LIP SYNC PART */
+        .mouth-container {
+            position: absolute;
+            top: 138px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 50px;
+            height: 30px;
+        }
+
+        .upper-lip {
+            width: 40px;
+            height: 8px;
+            background: #d4847a;
+            border-radius: 20px 20px 0 0;
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            transition: all 0.08s ease;
+        }
+
+        .lower-lip {
+            width: 36px;
+            height: 10px;
+            background: #c4706a;
+            border-radius: 0 0 18px 18px;
+            position: absolute;
+            top: 8px;
+            left: 50%;
+            transform: translateX(-50%);
+            transition: all 0.08s ease;
+        }
+
+        .mouth-opening {
+            width: 30px;
+            height: 0px;
+            background: #3d1515;
+            border-radius: 50%;
+            position: absolute;
+            top: 6px;
+            left: 50%;
+            transform: translateX(-50%);
+            transition: all 0.08s ease;
+            overflow: hidden;
+        }
+
+        .teeth {
+            width: 100%;
+            height: 6px;
+            background: white;
+            position: absolute;
+            top: 0;
+            border-radius: 0 0 4px 4px;
+        }
+
+        .tongue {
+            width: 16px;
+            height: 10px;
+            background: #e85a5a;
+            border-radius: 50%;
+            position: absolute;
+            bottom: -2px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        /* Lip sync shapes */
+        .mouth-container.viseme-rest .upper-lip { width: 38px; }
+        .mouth-container.viseme-rest .lower-lip { width: 34px; height: 8px; }
+        .mouth-container.viseme-rest .mouth-opening { height: 2px; width: 20px; }
+
+        .mouth-container.viseme-aa .upper-lip { width: 42px; height: 7px; }
+        .mouth-container.viseme-aa .lower-lip { width: 38px; height: 14px; }
+        .mouth-container.viseme-aa .mouth-opening { height: 16px; width: 28px; border-radius: 40%; }
+
+        .mouth-container.viseme-ee .upper-lip { width: 46px; height: 6px; }
+        .mouth-container.viseme-ee .lower-lip { width: 42px; height: 8px; }
+        .mouth-container.viseme-ee .mouth-opening { height: 8px; width: 34px; border-radius: 30%; }
+
+        .mouth-container.viseme-oo .upper-lip { width: 28px; height: 8px; border-radius: 50%; }
+        .mouth-container.viseme-oo .lower-lip { width: 26px; height: 12px; border-radius: 50%; }
+        .mouth-container.viseme-oo .mouth-opening { height: 14px; width: 18px; border-radius: 50%; }
+
+        .mouth-container.viseme-ff .upper-lip { width: 40px; height: 9px; top: 2px; }
+        .mouth-container.viseme-ff .lower-lip { width: 36px; height: 6px; }
+        .mouth-container.viseme-ff .mouth-opening { height: 4px; width: 24px; }
+
+        .mouth-container.viseme-mm .upper-lip { width: 40px; height: 5px; }
+        .mouth-container.viseme-mm .lower-lip { width: 38px; height: 5px; top: 5px; }
+        .mouth-container.viseme-mm .mouth-opening { height: 0px; }
+
+        .mouth-container.viseme-smile .upper-lip { width: 44px; height: 6px; border-radius: 0 0 20px 20px; }
+        .mouth-container.viseme-smile .lower-lip { width: 40px; height: 10px; }
+        .mouth-container.viseme-smile .mouth-opening { height: 10px; width: 30px; border-radius: 0 0 20px 20px; }
+
+        /* Cheeks (blush when happy) */
+        .cheek {
+            width: 22px;
+            height: 14px;
+            background: rgba(255, 130, 130, 0);
+            border-radius: 50%;
+            position: absolute;
+            top: 120px;
+            transition: background 0.5s;
+        }
+        .cheek.left { left: 22px; }
+        .cheek.right { right: 22px; }
+        .face.happy .cheek { background: rgba(255, 130, 130, 0.3); }
+
+        /* Status glow ring around avatar */
+        .avatar-glow {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            position: absolute;
+            top: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            border: 3px solid transparent;
+            transition: all 0.4s;
+        }
+
+        .avatar-glow.listening {
+            border-color: rgba(0, 212, 255, 0.5);
+            box-shadow: 0 0 30px rgba(0, 212, 255, 0.3);
+            animation: glowPulse 1.5s ease-in-out infinite;
+        }
+
+        .avatar-glow.thinking {
+            border-color: rgba(255, 165, 0, 0.5);
+            box-shadow: 0 0 30px rgba(255, 165, 0, 0.3);
+            animation: glowPulse 1s ease-in-out infinite;
+        }
+
+        .avatar-glow.speaking {
+            border-color: rgba(46, 213, 115, 0.5);
+            box-shadow: 0 0 30px rgba(46, 213, 115, 0.3);
+        }
+
+        @keyframes glowPulse {
+            0%, 100% { opacity: 1; transform: translateX(-50%) scale(1); }
+            50% { opacity: 0.7; transform: translateX(-50%) scale(1.03); }
+        }
+
+        /* Speech bubble */
+        .speech-bubble {
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(255,255,255,0.15);
+            border-radius: 12px;
+            padding: 6px 14px;
+            font-size: 12px;
+            color: #a0a0b8;
+            white-space: nowrap;
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+
+        .speech-bubble.visible { opacity: 1; }
+
+        /* Input Mode Tabs */
+        .input-mode-tabs {
+            display: flex;
+            gap: 0;
+            background: rgba(255, 255, 255, 0.06);
+            border-radius: 30px;
+            padding: 4px;
+            margin-bottom: 16px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .tab-btn {
+            padding: 10px 22px;
+            border: none;
+            border-radius: 26px;
+            font-size: 14px;
+            cursor: pointer;
+            background: transparent;
+            color: #a0a0b8;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .tab-btn.active {
+            background: linear-gradient(135deg, #00d4ff, #0099cc);
+            color: #ffffff;
+            font-weight: 600;
+            box-shadow: 0 4px 16px rgba(0, 212, 255, 0.3);
+        }
+
+        .tab-btn:not(.active):hover { color: #e8e8e8; background: rgba(255,255,255,0.06); }
+
+        /* Input Panels */
+        .input-panel { display: none; flex-direction: column; align-items: center; width: 100%; max-width: 600px; }
+        .input-panel.active { display: flex; }
+
+        /* Mic Button */
+        .mic-btn {
+            width: 64px;
+            height: 64px;
+            border-radius: 50%;
+            border: none;
+            background: linear-gradient(135deg, #00d4ff, #0099cc);
+            color: white;
+            font-size: 24px;
+            cursor: pointer;
+            margin: 12px auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 6px 30px rgba(0, 212, 255, 0.4);
+            transition: all 0.3s;
+        }
+
+        .mic-btn:hover { transform: scale(1.08); }
+        .mic-btn.listening {
+            background: linear-gradient(135deg, #ff4757, #ff3344);
+            box-shadow: 0 6px 30px rgba(255, 71, 87, 0.5);
+            animation: micPulse 1.2s ease-in-out infinite;
+        }
+
+        @keyframes micPulse {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(255, 71, 87, 0.6); }
+            50% { box-shadow: 0 0 0 18px rgba(255, 71, 87, 0); }
+        }
+
+        .mic-label { text-align: center; font-size: 12px; color: #a0a0b8; margin-top: 6px; }
+
+        /* Text Input */
+        .text-input-area { width: 100%; position: relative; }
+
+        .text-input-area textarea {
+            width: 100%;
+            min-height: 90px;
+            padding: 14px 16px 48px;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 14px;
+            color: #e8e8e8;
+            font-size: 15px;
+            font-family: inherit;
+            line-height: 1.5;
+            resize: vertical;
+            outline: none;
+            transition: border-color 0.3s;
+        }
+
+        .text-input-area textarea:focus { border-color: rgba(0, 212, 255, 0.5); }
+        .text-input-area textarea::placeholder { color: #6a6a8a; }
+
+        .text-input-actions { position: absolute; bottom: 10px; right: 10px; display: flex; gap: 8px; }
+
+        .correct-btn {
+            padding: 9px 18px;
+            background: linear-gradient(135deg, #00d4ff, #0099cc);
+            border: none;
+            border-radius: 24px;
+            color: white;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            transition: all 0.3s;
+        }
+
+        .correct-btn:hover { transform: scale(1.04); }
+
+        .clear-btn {
+            padding: 9px 14px;
+            background: rgba(255,255,255,0.08);
+            border: 1px solid rgba(255,255,255,0.12);
+            border-radius: 24px;
+            color: #a0a0b8;
+            font-size: 12px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .clear-btn:hover { background: rgba(255,255,255,0.14); color: #e8e8e8; }
+
+        /* Results */
+        .results { width: 100%; max-width: 600px; margin-top: 16px; }
+
+        .result-card {
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 14px;
+            padding: 16px 18px;
+            margin-bottom: 10px;
+            backdrop-filter: blur(10px);
+            opacity: 0;
+            transform: translateY(10px);
+            transition: all 0.4s ease-out;
+        }
+
+        .result-card.visible { opacity: 1; transform: translateY(0); }
+
+        .result-card .label {
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: #7a7a9a;
+            margin-bottom: 6px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .result-card .label i { font-size: 12px; }
+        .result-card .text { font-size: 15px; line-height: 1.5; color: #e8e8e8; }
+
+        .result-card.corrected { border-color: rgba(46, 213, 115, 0.3); background: rgba(46, 213, 115, 0.06); }
+        .result-card.corrected .label i { color: #2ed573; }
+        .result-card.corrected .text { color: #ffffff; font-weight: 500; }
+
+        .result-card.explanation { border-color: rgba(255, 165, 0, 0.3); background: rgba(255, 165, 0, 0.04); }
+        .result-card.explanation .label i { color: #ffa502; }
+        .result-card.explanation .text { font-size: 13px; color: #c8c8d8; }
+
+        /* Speak Button */
+        .speak-btn {
+            display: none;
+            align-items: center;
+            gap: 8px;
+            margin: 14px auto 0;
+            padding: 9px 18px;
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 30px;
+            color: #e8e8e8;
+            font-size: 13px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .speak-btn:hover { background: rgba(255, 255, 255, 0.14); }
+        .speak-btn.visible { display: flex; }
+
+        .status { text-align: center; font-size: 13px; color: #7a7a9a; margin-top: 8px; min-height: 18px; }
+
+        /* History */
+        .history-toggle {
+            margin-top: 20px;
+            background: none;
+            border: 1px solid rgba(255,255,255,0.1);
+            color: #a0a0b8;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 12px;
+            cursor: pointer;
+        }
+
+        .history-toggle:hover { border-color: rgba(255,255,255,0.3); color: #e8e8e8; }
+
+        .history { display: none; width: 100%; max-width: 600px; margin-top: 12px; }
+        .history.visible { display: block; }
+
+        .history-item {
+            background: rgba(255,255,255,0.03);
+            border: 1px solid rgba(255,255,255,0.06);
+            border-radius: 10px;
+            padding: 10px 14px;
+            margin-bottom: 6px;
+            font-size: 12px;
+        }
+
+        .history-item .orig { color: #ff6b6b; text-decoration: line-through; }
+        .history-item .corr { color: #2ed573; margin-top: 3px; }
+
+        .demo-notice {
+            margin-top: 24px;
+            padding: 12px 16px;
+            background: rgba(255, 165, 0, 0.08);
+            border: 1px solid rgba(255, 165, 0, 0.2);
+            border-radius: 10px;
+            font-size: 11px;
+            color: #cca050;
+            max-width: 600px;
+            width: 100%;
+            line-height: 1.4;
+        }
+
+        .demo-notice strong { color: #ffa502; }
+
+        @media (max-width: 480px) {
+            body { padding: 16px 12px; }
+            .avatar-container { transform: scale(0.85); margin-bottom: 10px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1><i class="fa-solid fa-comments"></i> English Correction Robot</h1>
+        <p>Speak or type — I'll correct it with lip-synced feedback!</p>
+    </div>
+
+    <!-- Avatar -->
+    <div class="avatar-container">
+        <div class="avatar-glow" id="avatarGlow"></div>
+        <div class="hair"></div>
+        <div class="ear left"></div>
+        <div class="ear right"></div>
+        <div class="face" id="face">
+            <div class="eyebrows">
+                <div class="eyebrow left"></div>
+                <div class="eyebrow right"></div>
+            </div>
+            <div class="eyes">
+                <div class="eye" id="eyeLeft">
+                    <div class="eyelid"></div>
+                    <div class="eyeball"></div>
+                </div>
+                <div class="eye" id="eyeRight">
+                    <div class="eyelid"></div>
+                    <div class="eyeball"></div>
+                </div>
+            </div>
+            <div class="nose"></div>
+            <div class="cheek left"></div>
+            <div class="cheek right"></div>
+            <div class="mouth-container viseme-rest" id="mouth">
+                <div class="upper-lip"></div>
+                <div class="mouth-opening">
+                    <div class="teeth"></div>
+                    <div class="tongue"></div>
+                </div>
+                <div class="lower-lip"></div>
+            </div>
+        </div>
+        <div class="speech-bubble" id="speechBubble">Hello! Speak to me 👋</div>
+    </div>
+
+    <!-- Input Tabs -->
+    <div class="input-mode-tabs">
+        <button class="tab-btn active" id="tabMic" onclick="switchTab('mic')">
+            <i class="fa-solid fa-microphone"></i> Speak
+        </button>
+        <button class="tab-btn" id="tabText" onclick="switchTab('text')">
+            <i class="fa-solid fa-keyboard"></i> Type
+        </button>
+    </div>
+
+    <!-- Mic Panel -->
+    <div class="input-panel active" id="panelMic">
+        <button class="mic-btn" id="micBtn">
+            <i class="fa-solid fa-microphone"></i>
+        </button>
+        <div class="mic-label" id="micLabel">Click to start listening</div>
+    </div>
+
+    <!-- Text Panel -->
+    <div class="input-panel" id="panelText">
+        <div class="text-input-area">
+            <textarea id="textInput" placeholder="Type your sentence here...
+Example: my name Kamal and I from India"></textarea>
+            <div class="text-input-actions">
+                <button class="clear-btn" onclick="clearText()"><i class="fa-solid fa-eraser"></i> Clear</button>
+                <button class="correct-btn" onclick="correctFromText()"><i class="fa-solid fa-wand-magic-sparkles"></i> Correct</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="status" id="status"></div>
+
+    <!-- Results -->
+    <div class="results">
+        <div class="result-card original" id="originalCard">
+            <div class="label"><i class="fa-solid fa-ear-listen"></i> What you said</div>
+            <div class="text" id="originalText"></div>
+        </div>
+        <div class="result-card corrected" id="correctedCard">
+            <div class="label"><i class="fa-solid fa-check-circle"></i> Corrected (American English)</div>
+            <div class="text" id="correctedText"></div>
+        </div>
+        <div class="result-card explanation" id="explanationCard">
+            <div class="label"><i class="fa-solid fa-lightbulb"></i> Explanation</div>
+            <div class="text" id="explanationText"></div>
+        </div>
+    </div>
+
+    <button class="speak-btn" id="speakBtn">
+        <i class="fa-solid fa-volume-high"></i> Hear corrected version (with lip sync)
+    </button>
+
+    <button class="history-toggle" id="historyToggle">
+        <i class="fa-solid fa-clock-rotate-left"></i> Show history
+    </button>
+    <div class="history" id="history"></div>
+
+    <div class="demo-notice">
+        <strong><i class="fa-solid fa-info-circle"></i> Note:</strong>
+        The avatar lip-syncs when speaking corrections aloud! Click "Hear corrected version" to see it in action.
+        Speech recognition requires <strong>Google Chrome</strong>.
+    </div>
+
+    <script>
+        // === DOM Elements ===
+        const face = document.getElementById('face');
+        const mouth = document.getElementById('mouth');
+        const avatarGlow = document.getElementById('avatarGlow');
+        const speechBubble = document.getElementById('speechBubble');
+        const eyeLeft = document.getElementById('eyeLeft');
+        const eyeRight = document.getElementById('eyeRight');
+        const micBtn = document.getElementById('micBtn');
+        const micLabel = document.getElementById('micLabel');
+        const statusEl = document.getElementById('status');
+        const originalCard = document.getElementById('originalCard');
+        const correctedCard = document.getElementById('correctedCard');
+        const explanationCard = document.getElementById('explanationCard');
+        const originalText = document.getElementById('originalText');
+        const correctedText = document.getElementById('correctedText');
+        const explanationText = document.getElementById('explanationText');
+        const speakBtn = document.getElementById('speakBtn');
+        const historyToggle = document.getElementById('historyToggle');
+        const historyDiv = document.getElementById('history');
+        const textInput = document.getElementById('textInput');
+
+        let isListening = false;
+        let correctionHistory = [];
+        let blinkInterval, lipSyncInterval;
+
+        // === BLINKING ===
+        function startBlinking() {
+            blinkInterval = setInterval(() => {
+                eyeLeft.classList.add('blink');
+                eyeRight.classList.add('blink');
+                setTimeout(() => {
+                    eyeLeft.classList.remove('blink');
+                    eyeRight.classList.remove('blink');
+                }, 150);
+            }, 3000 + Math.random() * 2000);
+        }
+        startBlinking();
+
+        // === LIP SYNC ENGINE ===
+        const visemeMap = {
+            'a': 'aa', 'e': 'ee', 'i': 'ee', 'o': 'oo', 'u': 'oo',
+            'b': 'mm', 'm': 'mm', 'p': 'mm',
+            'f': 'ff', 'v': 'ff',
+            'w': 'oo', 'r': 'oo',
+            'l': 'aa', 'n': 'aa', 'd': 'aa', 't': 'aa',
+            's': 'ee', 'z': 'ee', 'c': 'ee',
+            'th': 'ff', 'sh': 'oo', 'ch': 'ee',
+            ' ': 'rest', ',': 'rest', '.': 'rest'
+        };
+
+        function getViseme(char) {
+            return visemeMap[char.toLowerCase()] || 'aa';
+        }
+
+        function setViseme(viseme) {
+            mouth.className = 'mouth-container viseme-' + viseme;
+        }
+
+        function lipSyncText(text, onComplete) {
+            avatarGlow.className = 'avatar-glow speaking';
+            face.className = 'face happy';
+            let i = 0;
+            const chars = text.split('');
+            const speed = 70; // ms per character
+
+            lipSyncInterval = setInterval(() => {
+                if (i >= chars.length) {
+                    clearInterval(lipSyncInterval);
+                    setViseme('smile');
+                    setTimeout(() => {
+                        setViseme('rest');
+                        avatarGlow.className = 'avatar-glow';
+                        face.className = 'face';
+                        if (onComplete) onComplete();
+                    }, 800);
+                    return;
+                }
+                const v = getViseme(chars[i]);
+                setViseme(v);
+                i++;
+            }, speed);
+        }
+
+        function stopLipSync() {
+            clearInterval(lipSyncInterval);
+            setViseme('rest');
+            avatarGlow.className = 'avatar-glow';
+        }
+
+        // === EXPRESSIONS ===
+        function showExpression(type, duration) {
+            face.className = 'face ' + type;
+            setTimeout(() => { face.className = 'face'; }, duration || 2000);
+        }
+
+        function showBubble(text, duration) {
+            speechBubble.textContent = text;
+            speechBubble.classList.add('visible');
+            setTimeout(() => speechBubble.classList.remove('visible'), duration || 3000);
+        }
+
+        // === TAB SWITCHING ===
+        function switchTab(mode) {
+            document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+            document.querySelectorAll('.input-panel').forEach(p => p.classList.remove('active'));
+            if (mode === 'mic') {
+                document.getElementById('tabMic').classList.add('active');
+                document.getElementById('panelMic').classList.add('active');
+            } else {
+                document.getElementById('tabText').classList.add('active');
+                document.getElementById('panelText').classList.add('active');
+            }
+        }
+
+        // === TEXT INPUT ===
+        function correctFromText() {
+            const text = textInput.value.trim();
+            if (!text) { statusEl.textContent = '⚠️ Please type a sentence first.'; return; }
+            processInput(text);
+        }
+
+        function clearText() { textInput.value = ''; textInput.focus(); }
+
+        textInput.addEventListener('keydown', (e) => {
+            if ((e.ctrlKey || e.metaKey) && e.key === 'Enter') { e.preventDefault(); correctFromText(); }
+        });
+
+        // === SPEECH RECOGNITION ===
+        const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+        let recognition = null;
+
+        if (SpeechRecognition) {
+            recognition = new SpeechRecognition();
+            recognition.lang = 'en-US';
+            recognition.continuous = false;
+            recognition.interimResults = true;
+
+            recognition.onstart = () => {
+                isListening = true;
+                micBtn.classList.add('listening');
+                avatarGlow.className = 'avatar-glow listening';
+                showBubble("I'm listening... 👂", 10000);
+                micBtn.innerHTML = '<i class="fa-solid fa-stop"></i>';
+                micLabel.textContent = 'Listening... speak now!';
+                statusEl.textContent = '';
+                hideResults();
+            };
+
+            recognition.onresult = (event) => {
+                const transcript = event.results[0][0].transcript;
+                if (event.results[0].isFinal) { processInput(transcript); }
+                else { statusEl.textContent = '🎤 "' + transcript + '..."'; }
+            };
+
+            recognition.onerror = (event) => {
+                stopListening();
+                showBubble("I didn't catch that 😅", 3000);
+                if (event.error === 'no-speech') statusEl.textContent = "Didn't hear anything. Try again!";
+                else if (event.error === 'not-allowed') statusEl.textContent = '⚠️ Mic access denied.';
+                else statusEl.textContent = '⚠️ Error: ' + event.error;
+            };
+
+            recognition.onend = () => { if (isListening) stopListening(); };
+        } else {
+            micBtn.disabled = true;
+            micLabel.textContent = '⚠️ Use "Type" tab (speech not supported)';
+        }
+
+        micBtn.addEventListener('click', () => {
+            if (!recognition) return;
+            if (isListening) { recognition.stop(); stopListening(); }
+            else { recognition.start(); }
+        });
+
+        function stopListening() {
+            isListening = false;
+            micBtn.classList.remove('listening');
+            micBtn.innerHTML = '<i class="fa-solid fa-microphone"></i>';
+            micLabel.textContent = 'Click to start listening';
+            avatarGlow.className = 'avatar-glow';
+            speechBubble.classList.remove('visible');
+        }
+
+        function hideResults() {
+            originalCard.classList.remove('visible');
+            correctedCard.classList.remove('visible');
+            explanationCard.classList.remove('visible');
+            speakBtn.classList.remove('visible');
+        }
+
+       // === PROCESS INPUT ===
+        function processInput(text) {
+            stopListening();
+            avatarGlow.className = 'avatar-glow thinking';
+            showBubble("Let me think... 🤔", 2000);
+            showExpression('surprised', 1500);
+            statusEl.textContent = '🤔 Analyzing...';
+            hideResults();
+
+            setTimeout(() => {
+                const result = correctGrammar(text);
+                displayResult(text, result);
+                avatarGlow.className = 'avatar-glow';
+                statusEl.textContent = '';
+
+                // Auto-speak the corrected sentence with lip sync
+                setTimeout(() => speakCorrected(result.corrected), 800);
+
+                if (result.explanation.includes('🎉')) {
+                    showExpression('happy', 3000);
+                    showBubble("Perfect! 🎉", 3000);
+                } else {
+                    showExpression('happy', 3000);
+                    showBubble("Here's the correction! ✅", 3000);
+                }
+
+                correctionHistory.unshift({ original: text, corrected: result.corrected });
+                updateHistory();
+            }, 1200);
+        }
+
+        function displayResult(original, result) {
+            originalText.textContent = original;
+            correctedText.textContent = result.corrected;
+            explanationText.textContent = result.explanation;
+            setTimeout(() => originalCard.classList.add('visible'), 100);
+            setTimeout(() => correctedCard.classList.add('visible'), 300);
+            setTimeout(() => explanationCard.classList.add('visible'), 500);
+            setTimeout(() => speakBtn.classList.add('visible'), 600);
+        }
+
+        // === TEXT-TO-SPEECH WITH LIP SYNC (reusable) ===
+        function speakCorrected(text) {
+            if (!text) return;
+
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.lang = 'en-US';
+            utterance.rate = 0.85;
+            utterance.pitch = 1;
+
+            const voices = speechSynthesis.getVoices();
+            const usVoice = voices.find(v => v.lang === 'en-US' && v.localService) 
+                         || voices.find(v => v.lang === 'en-US');
+            if (usVoice) utterance.voice = usVoice;
+
+            utterance.onstart = () => { lipSyncText(text); };
+            utterance.onend = () => { 
+                stopLipSync(); 
+                setViseme('smile'); 
+                setTimeout(() => setViseme('rest'), 1000); 
+            };
+
+            speechSynthesis.cancel();
+            speechSynthesis.speak(utterance);
+        }
+
+        speakBtn.addEventListener('click', () => {
+            speakCorrected(correctedText.textContent);
+        });
+
+        // === HISTORY ===
+        historyToggle.addEventListener('click', () => {
+            historyDiv.classList.toggle('visible');
+            historyToggle.innerHTML = historyDiv.classList.contains('visible')
+                ? '<i class="fa-solid fa-clock-rotate-left"></i> Hide history'
+                : '<i class="fa-solid fa-clock-rotate-left"></i> Show history';
+        });
+
+        function updateHistory() {
+            historyDiv.innerHTML = correctionHistory.slice(0, 10).map(item => `
+                <div class="history-item">
+                    <div class="orig">❌ ${item.original}</div>
+                    <div class="corr">✅ ${item.corrected}</div>
+                </div>
+            `).join('');
+        }
+
+        // === GRAMMAR ENGINE ===
+        function correctGrammar(input) {
+            let corrected = input;
+            let explanations = [];
+
+            const rules = [
+                // Missing verbs (be-verb)
+                { pattern: /\bmy name\s+(?!is\b)(\w+)/gi, replacement: 'my name is $1', explain: '"my name [X]" → "my name is [X]" (missing "is")' },
+                { pattern: /\bhis name\s+(?!is\b)(\w+)/gi, replacement: 'his name is $1', explain: '"his name [X]" → "his name is [X]" (missing "is")' },
+                { pattern: /\bher name\s+(?!is\b)(\w+)/gi, replacement: 'her name is $1', explain: '"her name [X]" → "her name is [X]" (missing "is")' },
+                { pattern: /\bi\s+a\s+(\w+)/gi, replacement: 'I am a $1', explain: '"I a [X]" → "I am a [X]" (missing "am")' },
+                { pattern: /\bi\s+(\w+)\s+years old/gi, replacement: 'I am $1 years old', explain: '"I [X] years old" → "I am [X] years old" (missing "am")' },
+                { pattern: /\bi\s+from\b/gi, replacement: 'I am from', explain: '"I from" → "I am from" (missing "am")' },
+                { pattern: /\bhe\s+from\b/gi, replacement: 'he is from', explain: '"he from" → "he is from" (missing "is")' },
+                { pattern: /\bshe\s+from\b/gi, replacement: 'she is from', explain: '"she from" → "she is from" (missing "is")' },
+                { pattern: /\bthey\s+from\b/gi, replacement: 'they are from', explain: '"they from" → "they are from" (missing "are")' },
+                { pattern: /\bwe\s+from\b/gi, replacement: 'we are from', explain: '"we from" → "we are from" (missing "are")' },
+                { pattern: /\bi\s+happy\b/gi, replacement: 'I am happy', explain: '"I happy" → "I am happy" (missing "am")' },
+                { pattern: /\bi\s+good\b/gi, replacement: 'I am good', explain: '"I good" → "I am good" (missing "am")' },
+                { pattern: /\bi\s+fine\b/gi, replacement: 'I am fine', explain: '"I fine" → "I am fine" (missing "am")' },
+                { pattern: /\bi\s+tired\b/gi, replacement: 'I am tired', explain: '"I tired" → "I am tired" (missing "am")' },
+                { pattern: /\bi\s+hungry\b/gi, replacement: 'I am hungry', explain: '"I hungry" → "I am hungry" (missing "am")' },
+                { pattern: /\bi\s+is\b/gi, replacement: 'I am', explain: '"I is" → "I am" (subject-verb agreement)' },
+                { pattern: /\bhe\s+a\s+(\w+)/gi, replacement: 'he is a $1', explain: '"he a [X]" → "he is a [X]" (missing "is")' },
+                { pattern: /\bshe\s+a\s+(\w+)/gi, replacement: 'she is a $1', explain: '"she a [X]" → "she is a [X]" (missing "is")' },
+                { pattern: /\bthis\s+a\s+(\w+)/gi, replacement: 'this is a $1', explain: '"this a [X]" → "this is a [X]" (missing "is")' },
+                { pattern: /\bthat\s+a\s+(\w+)/gi, replacement: 'that is a $1', explain: '"that a [X]" → "that is a [X]" (missing "is")' },
+
+                // British to American
+                { pattern: /\bcolour\b/gi, replacement: 'color', explain: '"colour" → "color" (American spelling)' },
+                { pattern: /\bfavourite\b/gi, replacement: 'favorite', explain: '"favourite" → "favorite" (American spelling)' },
+                { pattern: /\bhonour\b/gi, replacement: 'honor', explain: '"honour" → "honor" (American spelling)' },
+                { pattern: /\blabour\b/gi, replacement: 'labor', explain: '"labour" → "labor" (American spelling)' },
+                { pattern: /\bneighbour\b/gi, replacement: 'neighbor', explain: '"neighbour" → "neighbor" (American spelling)' },
+                { pattern: /\brealise\b/gi, replacement: 'realize', explain: '"realise" → "realize" (American: -ize)' },
+                { pattern: /\borganise\b/gi, replacement: 'organize', explain: '"organise" → "organize" (American: -ize)' },
+                { pattern: /\brecognise\b/gi, replacement: 'recognize', explain: '"recognise" → "recognize" (American: -ize)' },
+                { pattern: /\banalyse\b/gi, replacement: 'analyze', explain: '"analyse" → "analyze" (American spelling)' },
+                { pattern: /\bcentre\b/gi, replacement: 'center', explain: '"centre" → "center" (American spelling)' },
+                { pattern: /\btheatre\b/gi, replacement: 'theater', explain: '"theatre" → "theater" (American spelling)' },
+                { pattern: /\bprogramme\b/gi, replacement: 'program', explain: '"programme" → "program" (American spelling)' },
+                { pattern: /\btravelling\b/gi, replacement: 'traveling', explain: '"travelling" → "traveling" (American: single l)' },
+                { pattern: /\bcancelled\b/gi, replacement: 'canceled', explain: '"cancelled" → "canceled" (American: single l)' },
+                { pattern: /\bgrey\b/gi, replacement: 'gray', explain: '"grey" → "gray" (American spelling)' },
+                { pattern: /\bdefence\b/gi, replacement: 'defense', explain: '"defence" → "defense" (American spelling)' },
+
+                // Grammar
+                { pattern: /\bhe don't\b/gi, replacement: "he doesn't", explain: '"he don\'t" → "he doesn\'t" (3rd person)' },
+                { pattern: /\bshe don't\b/gi, replacement: "she doesn't", explain: '"she don\'t" → "she doesn\'t" (3rd person)' },
+                { pattern: /\bit don't\b/gi, replacement: "it doesn't", explain: '"it don\'t" → "it doesn\'t" (3rd person)' },
+                { pattern: /\bthey was\b/gi, replacement: 'they were', explain: '"they was" → "they were" (agreement)' },
+                { pattern: /\bwe was\b/gi, replacement: 'we were', explain: '"we was" → "we were" (agreement)' },
+                { pattern: /\byou was\b/gi, replacement: 'you were', explain: '"you was" → "you were" (agreement)' },
+                { pattern: /\bmore better\b/gi, replacement: 'better', explain: '"more better" → "better" (double comparative)' },
+                { pattern: /\bmore worse\b/gi, replacement: 'worse', explain: '"more worse" → "worse" (double comparative)' },
+                { pattern: /\bcould of\b/gi, replacement: 'could have', explain: '"could of" → "could have"' },
+                { pattern: /\bshould of\b/gi, replacement: 'should have', explain: '"should of" → "should have"' },
+                { pattern: /\bwould of\b/gi, replacement: 'would have', explain: '"would of" → "would have"' },
+                { pattern: /\byour welcome\b/gi, replacement: "you're welcome", explain: '"your welcome" → "you\'re welcome"' },
+                { pattern: /\byour right\b/gi, replacement: "you're right", explain: '"your right" → "you\'re right"' },
+                { pattern: /\bi goed\b/gi, replacement: 'I went', explain: '"I goed" → "I went" (irregular past tense)' },
+                { pattern: /\bi runned\b/gi, replacement: 'I ran', explain: '"I runned" → "I ran" (irregular past tense)' },
+                { pattern: /\bi eated\b/gi, replacement: 'I ate', explain: '"I eated" → "I ate" (irregular past tense)' },
+                { pattern: /\balot\b/gi, replacement: 'a lot', explain: '"alot" → "a lot" (two words)' },
+                { pattern: /\birregardless\b/gi, replacement: 'regardless', explain: '"irregardless" → "regardless"' },
+                { pattern: /\bain't\b/gi, replacement: "isn't", explain: '"ain\'t" → "isn\'t" (standard English)' },
+                { pattern: /\bdon't got no\b/gi, replacement: "don't have any", explain: '"don\'t got no" → "don\'t have any" (double negative)' },
+            ];
+
+            for (const rule of rules) {
+                if (rule.pattern.test(corrected)) {
+                    corrected = corrected.replace(rule.pattern, rule.replacement);
+                    explanations.push(rule.explain);
+                }
+            }
+
+            corrected = corrected.replace(/\bi\b(?=[^'t])/g, 'I');
+
+            if (corrected.length > 0 && corrected[0] !== corrected[0].toUpperCase()) {
+                corrected = corrected[0].toUpperCase() + corrected.slice(1);
+                explanations.push('Capitalized first letter.');
+            }
+
+            if (corrected.length > 0 && !/[.!?]$/.test(corrected.trim())) {
+                corrected = corrected.trim() + '.';
+                explanations.push('Added period.');
+            }
+
+            if (explanations.length <= 2 && explanations.every(e => e.includes('period') || e.includes('Capitalized'))) {
+                if (corrected.toLowerCase().replace(/[.!?]/g, '').trim() === input.toLowerCase().trim()) {
+                    explanations = ['Great job! Your sentence is already correct in American English. 🎉'];
+                }
+            }
+
+            return { corrected, explanation: explanations.join(' • ') };
+        }
+
+        // Preload voices & show initial bubble
+        speechSynthesis.getVoices();
+        speechSynthesis.onvoiceschanged = () => speechSynthesis.getVoices();
+        setTimeout(() => showBubble("Hello! Speak to me 👋", 4000), 500);
+    </script>
+
+
+</body></html>
